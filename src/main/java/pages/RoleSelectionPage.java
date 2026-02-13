@@ -7,6 +7,8 @@ import org.openqa.selenium.support.PageFactory;
 
 public class RoleSelectionPage {
 
+    protected WebDriver driver;
+
     public RoleSelectionPage(WebDriver driver) {
         PageFactory.initElements(driver, this);
     }

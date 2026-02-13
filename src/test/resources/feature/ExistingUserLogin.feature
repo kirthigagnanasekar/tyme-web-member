@@ -1,6 +1,6 @@
 Feature: TyMe Member Login with OTP Authentication
 
-  Scenario: Verify successful login for TyMe member using OTP
+   Background: Verify successful login for TyMe member using OTP
     Given I launch the application URL
     Then I should land on the role selection page
     When I choose the TyMe member tile
@@ -13,3 +13,12 @@ Feature: TyMe Member Login with OTP Authentication
     When I enter the 6 digit OTP "123456"
     And I tap on the Verify button
     Then I should land on the dashboard
+
+     Scenario:
+       When I tap on My accounts from side navigation bar
+       Then I lands on My accounts page
+       Then I verify I am on My profile page
+       Then I update my Date of Birth as 14 "May" 1987
+       Then I updated a state as "Georgia"
+       Then I updated a zipcode as "90001"
+       And I updated my profile

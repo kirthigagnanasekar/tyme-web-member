@@ -12,7 +12,7 @@ import java.util.List;
 
 public class LoginAuthenticationPage {
 
-    WebDriver driver;
+    protected WebDriver driver;
 
     public LoginAuthenticationPage(WebDriver driver) {
 
