@@ -18,7 +18,10 @@ Feature: TyMe Member Login with OTP Authentication
        When I tap on My accounts from side navigation bar
        Then I lands on My accounts page
        Then I verify I am on My profile page
-       Then I update my Date of Birth as 14 "May" 1987
-       Then I updated a state as "Georgia"
+       Then I change the First Name as "Kirthiga"
+       And I change the Last Name as "QA"
+       Then I updated the gender
+       Then I update my Date of Birth as 15 "April" 1988
+       Then I updated a state as "California"
        Then I updated a zipcode as "90001"
        And I updated my profile

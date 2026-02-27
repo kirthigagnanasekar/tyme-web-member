@@ -1,7 +1,6 @@
 package testcases;
 
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.devtools.v122.profiler.model.Profile;
 import org.testng.Assert;
 import pages.DashboardPage;
 import pages.MyProfilePage;
@@ -39,6 +38,18 @@ public class EditProfile {
         else{
             profilePage.profileTabClick();
         }
+    }
+
+    public void enterFirstName(String firstNameInput) {
+        profilePage.enterFirstName(firstNameInput);
+    }
+
+    public void enterLastName(String lastNameInput) {
+        profilePage.enterLastName(lastNameInput);
+    }
+
+    public void updateGender() {
+        profilePage.chooseGender();
     }
 
     public void tapOnDOBField(){

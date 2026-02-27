@@ -92,10 +92,24 @@ public class LoginAsTyMe_Member {
         editProfile.LandsOnMyAccount();
     }
 
-
     @Then("I verify I am on My profile page")
     public void iVerifyIAmOnMyProfilePage() {
         editProfile.profileTab();
+    }
+
+    @Then("I change the First Name as {string}")
+    public void iChangeTheFirstNameAs(String firstName) {
+        editProfile.enterFirstName(firstName);
+    }
+
+    @And("I change the Last Name as {string}")
+    public void iChangeTheLastNameAs(String lastName) {
+        editProfile.enterLastName(lastName);
+    }
+
+    @Then("I updated the gender")
+    public void iUpdatedTheGender() {
+       editProfile.updateGender();
     }
 
     @Then("I update my Date of Birth and select year {string} {string} {string} drop down")
@@ -103,7 +117,6 @@ public class LoginAsTyMe_Member {
         editProfile.tapOnDOBField();
         editProfile.selectYear(year);
     }
-
 
     @Then("I update my Date of Birth as {int} {string} {int}")
     public void iUpdateMyDateOfBirthAsMarch(int day, String month, int year) {
@@ -127,7 +140,6 @@ public class LoginAsTyMe_Member {
     public void iUpdatedMyProfile() {
         editProfile.saveAndUpdate();
     }
-
 
 }
 
